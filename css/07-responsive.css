@@ -1,0 +1,12 @@
+/* ═══ BLOC 1.7 — RESPONSIVE ═══ */
+@media(max-width:840px),(max-aspect-ratio:1/1){
+ .shellBody{flex-direction:column}
+ .nav{flex:none;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px}
+ .navBtn{flex:0 0 auto;border-left:0;border-bottom:3px solid transparent}
+ .navBtn.on{border-left:0;border-bottom-color:var(--neo)}
+ .navBtn small{display:none}
+ .stage{flex-direction:column;align-items:center}
+ .side{flex:none;width:100%;max-width:96vw;flex-direction:row;gap:8px;overflow:visible}
+ .side .panel{flex:1;min-width:0}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #lgP,#ctP{display:none}.col{width:100%}}
+@media(max-height:560px){#lgP{display:none}}
