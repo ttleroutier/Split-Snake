@@ -121,11 +121,16 @@ loop(now)                        [14.3]
 
 ## Publication
 
--mkdir split-snake && cd split-snake
--créer les fichiers ci-dessus
--git init && git add . && git commit -m "feat: Split Snake modulaire (blocs 1-17)"
--gh repo create split-snake --public --source=. --push
+- mkdir split-snake && cd split-snake
+
+créer les fichiers ci-dessus
+
+- git init && git add . && git commit -m "feat: Split Snake modulaire (blocs 1-17)"
+
+- gh repo create split-snake --public --source=. --push
 
 sans GitHub CLI :
+
 -git remote add origin https://github.com/<user>/split-snake.git
+
 -git branch -M main && git push -u origin main
