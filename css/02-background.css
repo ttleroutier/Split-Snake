@@ -1,0 +1,6 @@
+/* ═══ BLOC 1.2 — FOND ANIMÉ + SCANLINES ═══ */
+#bgCv{position:fixed;inset:0;z-index:0;pointer-events:none}
+#fx{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px)}
+#fx::after{content:"";position:absolute;inset:0;
+ background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.55) 100%)}
